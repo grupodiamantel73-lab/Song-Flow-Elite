@@ -1,0 +1,22 @@
+{
+  "name": "SONICFLOW ELITE PRO",
+  "short_name": "SonicFlow",
+  "description": "High-End AI Studio Infrastructure for Elite Engineering.",
+  "icons": [
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8a/Google_Gemini_logo.svg/1024px-Google_Gemini_logo.svg.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ],
+  "start_url": ".",
+  "display": "standalone",
+  "theme_color": "#50C878",
+  "background_color": "#050505",
+  "requestFramePermissions": [
+    "camera",
+    "microphone",
+    "geolocation"
+  ]
+}
